@@ -1,0 +1,56 @@
+{
+ "name": "Baba Is You",
+ "steamID": 736260,
+ "slug": "baba-is-you",
+ "website": "https://www.hempuli.com/Baba/",
+ "platforms": {
+  "windows": true,
+  "mac": true,
+  "linux": true
+ },
+ "release_date": {
+  "coming_soon": false,
+  "date": "Mar 13, 2019"
+ },
+ "image": "images/baba-is-you.jpg",
+ "german_content": {
+  "short_description": "Baba Is You ist ein Puzzlespiel, in dem die Regeln aus interagierbaren Blöcken bestehen. Durch geschickte Kombination lässt sich der Ablauf des Spiels ändern, gefundene Objekte wiederverwenden und überraschende Interaktionen hevorrufen!",
+  "categories": [
+   "Einzelspieler",
+   "Steam-Errungenschaften",
+   "Unterstützung für DUALSHOCK Controller",
+   "Unterstützung für DUALSHOCK Controller",
+   "DualSense-Controllerunterstützung",
+   "DualSense-Controllerunterstützung",
+   "Teilweise Controllerunterstützung",
+   "Steam Cloud",
+   "Remote Play auf Smartphones",
+   "Remote Play auf Tablets",
+   "Remote Play auf TV-Geräten",
+   "Familienbibliothek"
+  ],
+  "genres": [
+   "Indie"
+  ]
+ },
+ "english_content": {
+  "short_description": "Baba Is You is a puzzle game where the rules you have to follow are present as blocks you can interact with. By manipulating them, you can change how the game works, repurpose things you find in the levels and cause surprising interactions!",
+  "categories": [
+   "Single-player",
+   "Steam Achievements",
+   "DualShock Controller Support",
+   "DualShock Controller Support",
+   "DualSense Controller Support",
+   "DualSense Controller Support",
+   "Partial Controller Support",
+   "Steam Cloud",
+   "Remote Play on Phone",
+   "Remote Play on Tablet",
+   "Remote Play on TV",
+   "Family Sharing"
+  ],
+  "genres": [
+   "Indie"
+  ]
+ }
+}

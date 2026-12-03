@@ -8,9 +8,10 @@ A curated list of games for software engineers that have that certain something 
 
 ## Table of Contents
 
-* [Games](#games) (21 games)
+* [Games](#games) (24 games)
   * [7 Billion Humans](#7-billion-humans)
   * [Artifacts](#artifacts)
+  * [Baba Is You](#baba-is-you)
   * [Bitburner](#bitburner)
   * [Craftomation 101: Programming &amp; Craft](#craftomation-101-programming-and-craft)
   * [Desynced](#desynced)
@@ -20,6 +21,7 @@ A curated list of games for software engineers that have that certain something 
   * [Mindustry](#mindustry)
   * [Net.Attack()](#net-attack)
   * [Oort](#oort)
+  * [Opus Magnum](#opus-magnum)
   * [Satisfactory](#satisfactory)
   * [Screeps: Arena](#screeps-arena)
   * [Screeps: World](#screeps-world)
@@ -30,6 +32,7 @@ A curated list of games for software engineers that have that certain something 
   * [SpaceTraders](#spacetraders)
   * [The Farmer Was Replaced](#the-farmer-was-replaced)
   * [TIS-100](#tis-100)
+  * [while True: learn()](#while-true-learn)
 * [Still not enough?](#still-not-enough)
 * [How to contribute](#how-to-contribute)
 </ul>
@@ -59,6 +62,19 @@ Artifacts is a sandbox MMORPG designed for code lovers, where you control your c
 * Programmable: Yes 🤖
 * Available for <img src="./assets/windows.svg" alt="Windows" title="Windows" width="15"/> <img src="./assets/apple-os.svg" alt="macOS" title="macOS" width="15"/> <img src="./assets/linux.svg" alt="Linux" title="Linux" width="15"/>
 * [Website of Artifacts](https://www.artifactsmmo.com/)
+
+----
+
+<h3 id="baba-is-you">Baba Is You</h3>
+
+<img align="right" width="215" height="215" src="./generated/images/baba-is-you.jpg" />
+
+Baba Is You is a puzzle game where the rules you have to follow are present as blocks you can interact with. By manipulating them, you can change how the game works, repurpose things you find in the levels and cause surprising interactions!
+* Genre: Indie
+* Available for <img src="./assets/windows.svg" alt="Windows" title="Windows" width="15"/> <img src="./assets/apple-os.svg" alt="macOS" title="macOS" width="15"/> <img src="./assets/linux.svg" alt="Linux" title="Linux" width="15"/>
+* Release: Wednesday, 13. March 2019
+* [Website of Baba Is You](https://www.hempuli.com/Baba/)
+* [Baba Is You @ Steam](https://store.steampowered.com/app/736260/)
 
 ----
 
@@ -178,6 +194,19 @@ Oort is a &#39;programming game&#39; where you write Rust code to control a flee
 * [Website of Oort](https://oort.rs/)
 * [Source Code for Oort @ Source Code Repository](https://github.com/rlane/oort3)
 * License: [GPL-3.0](https://github.com/rlane/oort3/blob/master/LICENSE)
+
+----
+
+<h3 id="opus-magnum">Opus Magnum</h3>
+
+<img align="right" width="215" height="215" src="./generated/images/opus-magnum.jpg" />
+
+Opus Magnum is the latest open-ended puzzle game from Zachtronics, the creators of SpaceChem, Infinifactory, and SHENZHEN I/O. Design and build machines that assemble potions, poisons, and more using the alchemical engineer’s most advanced tool: the transmutation engine!
+* Genre: Indie, Simulation
+* Available for <img src="./assets/windows.svg" alt="Windows" title="Windows" width="15"/> <img src="./assets/apple-os.svg" alt="macOS" title="macOS" width="15"/> <img src="./assets/linux.svg" alt="Linux" title="Linux" width="15"/>
+* Release: Thursday, 07. December 2017
+* [Website of Opus Magnum](http://www.zachtronics.com/opus-magnum)
+* [Opus Magnum @ Steam](https://store.steampowered.com/app/558990/)
 
 ----
 
@@ -315,6 +344,19 @@ TIS-100 is an open-ended programming game by Zachtronics, the creators of SpaceC
 * Release: Monday, 20. July 2015
 * [Website of TIS-100](http://www.zachtronics.com/tis-100)
 * [TIS-100 @ Steam](https://store.steampowered.com/app/370360/)
+
+----
+
+<h3 id="while-true-learn">while True: learn()</h3>
+
+<img align="right" width="215" height="215" src="./generated/images/while-true-learn.jpg" />
+
+You&#39;re a programmer. Your cat is a better one. Solve visual puzzles built from real machine learning ideas, from decision trees to neural networks, to create a cat-to-human translator. Take freelance jobs, upgrade your rig, gamble on startups, dress up the cat. No coding required, curiosity is.
+* Genre: Indie, Simulation
+* Available for <img src="./assets/windows.svg" alt="Windows" title="Windows" width="15"/> <img src="./assets/apple-os.svg" alt="macOS" title="macOS" width="15"/> <img src="./assets/linux.svg" alt="Linux" title="Linux" width="15"/>
+* Release: Thursday, 17. January 2019
+* [Website of while True: learn()](https://luden.io/wtl/)
+* [while True: learn() @ Steam](https://store.steampowered.com/app/619150/)
 
 ----
 

@@ -1,0 +1,48 @@
+{
+ "name": "Opus Magnum",
+ "steamID": 558990,
+ "slug": "opus-magnum",
+ "website": "http://www.zachtronics.com/opus-magnum",
+ "platforms": {
+  "windows": true,
+  "mac": true,
+  "linux": true
+ },
+ "release_date": {
+  "coming_soon": false,
+  "date": "Dec 7, 2017"
+ },
+ "image": "images/opus-magnum.jpg",
+ "german_content": {
+  "short_description": "Opus Magnum ist der neuste, endlos spielbare Puzzle-Titel von Zachtronics, den Entwicklern von SpaceChem, Infinifactory und SHENZHEN I/O. Entwirf und baue Maschinen, die Tränke, Gifte und mehr herstellen. Nutze dazu das fortschrittlichste Werkzeug des alchemistischen Engineerings: die Transmutationsmaschine!",
+  "categories": [
+   "Einzelspieler",
+   "Steam-Errungenschaften",
+   "Steam Workshop",
+   "Steam Cloud",
+   "Steam-Bestenlisten",
+   "Enthält Level-Editor",
+   "Familienbibliothek"
+  ],
+  "genres": [
+   "Indie",
+   "Simulationen"
+  ]
+ },
+ "english_content": {
+  "short_description": "Opus Magnum is the latest open-ended puzzle game from Zachtronics, the creators of SpaceChem, Infinifactory, and SHENZHEN I/O. Design and build machines that assemble potions, poisons, and more using the alchemical engineer’s most advanced tool: the transmutation engine!",
+  "categories": [
+   "Single-player",
+   "Steam Achievements",
+   "Steam Workshop",
+   "Steam Cloud",
+   "Steam Leaderboards",
+   "Includes level editor",
+   "Family Sharing"
+  ],
+  "genres": [
+   "Indie",
+   "Simulation"
+  ]
+ }
+}

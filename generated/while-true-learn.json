@@ -1,0 +1,70 @@
+{
+ "name": "while True: learn()",
+ "steamID": 619150,
+ "slug": "while-true-learn",
+ "website": "https://luden.io/wtl/",
+ "platforms": {
+  "windows": true,
+  "mac": true,
+  "linux": true
+ },
+ "release_date": {
+  "coming_soon": false,
+  "date": "Jan 17, 2019"
+ },
+ "image": "images/while-true-learn.jpg",
+ "german_content": {
+  "short_description": "Du bist Programmierer. Deine Katze ist die bessere. Löse visuelle Rätsel aus echten Ideen des maschinellen Lernens, von Entscheidungsbäumen bis zu neuronalen Netzen, und baue einen Katze-zu-Mensch-Übersetzer. Aufträge, Hardware, Startups, Katzen-Outfits. Kein Code nötig.",
+  "categories": [
+   "Einzelspieler",
+   "Steam-Errungenschaften",
+   "Volle Controllerunterstützung",
+   "Steam-Sammelkarten",
+   "Anpassbare Textgröße",
+   "Kamerakomfort",
+   "Benutzerdefinierte Lautstärkeregelung",
+   "Nur Maus",
+   "#category_playable_at_your_own_pace",
+   "Spielbar ohne zeitgesteuerte Eingabe",
+   "Unterstützung für DUALSHOCK Controller",
+   "Unterstützung für DUALSHOCK Controller",
+   "DualSense-Controllerunterstützung",
+   "DualSense-Controllerunterstützung",
+   "Jederzeit speichern",
+   "Unterstützung der Steam-Eingabe-API",
+   "Steam Cloud",
+   "Familienbibliothek"
+  ],
+  "genres": [
+   "Indie",
+   "Simulationen"
+  ]
+ },
+ "english_content": {
+  "short_description": "You're a programmer. Your cat is a better one. Solve visual puzzles built from real machine learning ideas, from decision trees to neural networks, to create a cat-to-human translator. Take freelance jobs, upgrade your rig, gamble on startups, dress up the cat. No coding required, curiosity is.",
+  "categories": [
+   "Single-player",
+   "Steam Achievements",
+   "Full controller support",
+   "Steam Trading Cards",
+   "Adjustable Text Size",
+   "Camera Comfort",
+   "Custom Volume Controls",
+   "Mouse Only Option",
+   "#category_playable_at_your_own_pace",
+   "Playable without Timed Input",
+   "DualShock Controller Support",
+   "DualShock Controller Support",
+   "DualSense Controller Support",
+   "DualSense Controller Support",
+   "Save Anytime",
+   "Steam Input API Support",
+   "Steam Cloud",
+   "Family Sharing"
+  ],
+  "genres": [
+   "Indie",
+   "Simulation"
+  ]
+ }
+}
