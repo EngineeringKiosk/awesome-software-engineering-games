@@ -14,7 +14,7 @@ import (
 	"strings"
 	"time"
 
-	gh "github.com/google/go-github/v92/github"
+	gh "github.com/google/go-github/v93/github"
 	"github.com/spf13/cobra"
 
 	ghutil "github.com/EngineeringKiosk/awesome-software-engineering-games/github"
