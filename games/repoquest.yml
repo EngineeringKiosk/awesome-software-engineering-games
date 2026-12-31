@@ -1,0 +1,22 @@
+name: RepoQuest
+steamID: 0
+website: https://metraflaxtech-png.github.io/repoquest/
+repository: https://github.com/metraflaxtech-png/repoquest
+programmable: false
+
+# Manual added information, as this game is not available on Steam (where we pull most of the information from).
+image: ../games/images/repoquest.png # Relative path to the image from the `generated` folder.
+platforms:
+  windows: true
+  mac: true
+  linux: true
+release_date:
+  date: "Dec 29, 2026"
+english_content:
+  short_description: "RepoQuest turns a public GitHub repository into a pixel-art world you can walk around in. The most important files become buildings grouped into districts by folder, key files get guardians, and imports and references become paths between them."
+  genres:
+    - "Adventure"
+    - "Software Engineering"
+german_content:
+  short_description: ""
+  genres:
